@@ -125,8 +125,9 @@ asks "New arrivals: N. Close the table to others?" with a **Close** button.
   someone at the table or a waiter for help."
 
 **We're leaving.** Frees your seats. Anyone staying can reopen the table to others. This works only
-after all your orders have been served; until then you see "Please wait until all your orders have
-been served."
+when everything you ordered is paid and served (today every order is paid before it reaches the
+kitchen); until then you see "Please wait until all your orders have been served." After that, it is
+up to you when to leave.
 
 **Automatic release.** If you leave without pressing the button, the system frees the seats by itself,
 based on how long cooking, serving and eating usually take. The table stays open for orders that have
